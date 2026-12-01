@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NumericalIntegration.Tests/NumericalIntegration.Tests.csproj" />
+  <Project Path="NumericalIntegration.Wpf/NumericalIntegration.Wpf.csproj" />
+</Solution>
